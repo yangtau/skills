@@ -11,6 +11,10 @@
       url = "github:mattpocock/skills";
       flake = false;
     };
+    pstack = {
+      url = "github:backnotprop/pstack";
+      flake = false;
+    };
   };
 
   outputs =
@@ -18,6 +22,7 @@
     , nixpkgs
     , lark-cli
     , mattpocock
+    , pstack
     ,
     }:
     let
@@ -37,6 +42,14 @@
       # Skills picked from mattpocock/skills (dir relative to repo root; name = basename).
       mattpocockSkills = [
         "skills/productivity/handoff"
+      ];
+
+      # All skills from backnotprop/pstack (auto-discovered under skills/).
+      pstackSkills = nixpkgs.lib.pipe (builtins.readDir (pstack + "/skills")) [
+        (nixpkgs.lib.filterAttrs (
+          name: type: type == "directory" && builtins.pathExists (pstack + "/skills/${name}/SKILL.md")
+        ))
+        (nixpkgs.lib.mapAttrs (name: _: pstack + "/skills/${name}"))
       ];
 
       # lark-cli: every upstream skills/lark-* sub-skill is copied under
@@ -71,7 +84,8 @@
 
       mkSkills =
         pkgs:
-        nixpkgs.lib.genAttrs ownSkills (name: self + "/skills/${name}")
+        pstackSkills
+        // nixpkgs.lib.genAttrs ownSkills (name: self + "/skills/${name}")
         // builtins.listToAttrs (
           map (dir: nixpkgs.lib.nameValuePair (baseNameOf dir) (mattpocock + "/${dir}")) mattpocockSkills
         )

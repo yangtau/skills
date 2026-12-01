@@ -17,6 +17,9 @@ From [mattpocock/skills](https://github.com/mattpocock/skills): `improve-codebas
 `domain-modeling`, `codebase-design`, `retro`, `grilling`, `writing-for-agents`. Other candidates are listed
 (commented out) in `flake.nix`.
 
+From [backnotprop/pstack](https://github.com/backnotprop/pstack): every skill under `skills/` (auto-discovered
+at evaluation time).
+
 ## Flake outputs
 
 - `skills.<system>` — attrset of skill name → directory (store path or derivation) whose root contains `SKILL.md`.
@@ -34,7 +37,7 @@ inputs.skills.skills.${system}.lark-cli
 
 ## Updating
 
-Upstream sources (`lark-cli`, `mattpocock`, `nixpkgs`) are pinned in `flake.lock`.
+Upstream sources (`lark-cli`, `mattpocock`, `pstack`, `nixpkgs`) are pinned in `flake.lock`.
 `.github/workflows/update.yml` runs daily (and on demand): `nix flake update`, `nix build .#default`,
 then commits `flake.lock` to `main` if anything changed. To update manually:
 
