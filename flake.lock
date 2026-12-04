@@ -3,11 +3,11 @@
     "lark-cli": {
       "flake": false,
       "locked": {
-        "lastModified": 1794986705,
-        "narHash": "sha256-ESXRBwCCMpDOpDZ3sQpZV6duaV5lALAk4DYdRBUsKHI=",
+        "lastModified": 1796312855,
+        "narHash": "sha256-MDjsMy+kciFFHYnG1Q6zR0sb9Rx918OJt6CKwTuQALM=",
         "owner": "larksuite",
         "repo": "cli",
-        "rev": "c5fbf1a52df77d5cb9cac2b1501770b2fb9af7d2",
+        "rev": "71f8b946f483575999994023b31453eddf8110e8",
         "type": "github"
       },
       "original": {
@@ -19,11 +19,11 @@
     "mattpocock": {
       "flake": false,
       "locked": {
-        "lastModified": 1796078521,
-        "narHash": "sha256-iN7Ynrt9tr+unpt0f1/hgc09jt/Ob0TnVFA+NRUkIKY=",
+        "lastModified": 1796320682,
+        "narHash": "sha256-60VEq7tar9Cp98YSg6VqwP/a2c+GYA0IOlYrORXYzsk=",
         "owner": "mattpocock",
         "repo": "skills",
-        "rev": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+        "rev": "58af1d77d729302e277e034758973e42561a63f8",
         "type": "github"
       },
       "original": {
@@ -51,11 +51,11 @@
     "pstack": {
       "flake": false,
       "locked": {
-        "lastModified": 1796231368,
-        "narHash": "sha256-GH+AIqpq3PH/QR23E7OB2NdOW5n6h4Z9EHa4eykUHYo=",
+        "lastModified": 1796274078,
+        "narHash": "sha256-/LHsz7DChO4xp8KAH1PmQHkuMDOcktX2BinReOVs77k=",
         "owner": "backnotprop",
         "repo": "pstack",
-        "rev": "940b566aa2e4443507342e225640a2c7bc4f0377",
+        "rev": "0bd986baf1396abce4fdfbf9b9fad072c9ef1c5c",
         "type": "github"
       },
       "original": {
