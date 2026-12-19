@@ -19,11 +19,11 @@
     "mattpocock": {
       "flake": false,
       "locked": {
-        "lastModified": 1797499423,
-        "narHash": "sha256-DyMKTrOgl2y2Zzw8jMeSJmXpaeDROrUUjrPlN+H3fsM=",
+        "lastModified": 1797602469,
+        "narHash": "sha256-AdSZJFKVA7LC1TxjZKWIi0aZ9W40ix2ASPqNGZmC5XM=",
         "owner": "mattpocock",
         "repo": "skills",
-        "rev": "61703f8f71d668e40369940cc95e0d758d02e67b",
+        "rev": "349eb107553f051004ac8fb48323ba4e0e804193",
         "type": "github"
       },
       "original": {
@@ -51,11 +51,11 @@
     "pstack": {
       "flake": false,
       "locked": {
-        "lastModified": 1797570134,
-        "narHash": "sha256-8QhHJghhWznlUksVMw4fmsvPLtkC9qpw2Lw9CP0aBsE=",
+        "lastModified": 1797604041,
+        "narHash": "sha256-tdKXAFM7KL1H0D1fxtR1qMW3cmKqgqBTGeGzUuVSxhM=",
         "owner": "backnotprop",
         "repo": "pstack",
-        "rev": "1f97edcf43e2d2543275c28e09700e85f2a3a941",
+        "rev": "9e96163f882f3d9450a116ad7567c189a986ac3a",
         "type": "github"
       },
       "original": {
