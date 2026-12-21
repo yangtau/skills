@@ -51,11 +51,11 @@
     "pstack": {
       "flake": false,
       "locked": {
-        "lastModified": 1797694907,
-        "narHash": "sha256-ieVGwZXldgI3xVu8G/Xs5ARFq5Gjkn3YKqKAw48rQ1s=",
+        "lastModified": 1797830475,
+        "narHash": "sha256-su4/CHEm1w0tcEQRNYC5BSM9LN5uY1fYBnV65Z7Lb8E=",
         "owner": "backnotprop",
         "repo": "pstack",
-        "rev": "b5041504c48fc9b357237d79e1fb6ebcbfe277ce",
+        "rev": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
         "type": "github"
       },
       "original": {
