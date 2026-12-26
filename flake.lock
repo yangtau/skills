@@ -3,11 +3,11 @@
     "lark-cli": {
       "flake": false,
       "locked": {
-        "lastModified": 1798104772,
-        "narHash": "sha256-kR8KsuGhqVRWVA7X0OaNO3vLLWOlz4fCO1fsosBxaLg=",
+        "lastModified": 1798189454,
+        "narHash": "sha256-jad6xw7am8Ouommn9sN35kpasl03ZyGYXRmnqJE4K8M=",
         "owner": "larksuite",
         "repo": "cli",
-        "rev": "abc17b7d7b1aa1b49b8b34e0e02271300000a66b",
+        "rev": "c1a2a8afdbabd612be2294feb862a0f8277203f4",
         "type": "github"
       },
       "original": {
@@ -34,11 +34,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797460341,
-        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
+        "lastModified": 1798133650,
+        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
         "type": "github"
       },
       "original": {
